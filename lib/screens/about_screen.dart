@@ -45,6 +45,7 @@ class AboutScreen extends StatelessWidget {
               padding: const EdgeInsets.all(16),
               child: Text(
                 'Student: $studentName\n\n'
+                'This project was customized for my Flutter final assignment.'
                 'This application helps users explore tourism places in Jordan. '
                 'It includes a home screen, places list, details screen, saved places, '
                 'and about screen.',
