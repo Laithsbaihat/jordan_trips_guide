@@ -1,0 +1,31 @@
+DISCUSSION ANSWERS - Jordan Trips Guide
+
+1. Explain project folder structure.
+I divided the project into models, controllers, screens, and widgets.
+Models contain the data structure. The controller manages the data and filtering logic.
+Screens contain the UI pages. Widgets contain reusable UI components such as PlaceCard.
+
+2. Explain one model class and why it was created.
+PlaceModel represents one tourism place. It contains title, description, category, city, images, map link, rating, and saved status.
+I created it to keep the data organized instead of writing many separate variables inside widgets.
+
+3. Explain ListView.builder and where data comes from.
+ListView.builder creates list items dynamically based on the number of items in the list.
+In my app, it gets data from PlaceController, specifically from allPlaces, filterPlaces, or savedPlaces.
+
+4. Explain how data is passed to the details screen.
+When the user taps a place card, I use Navigator.push and pass the selected PlaceModel object to DetailsScreen through the constructor.
+
+5. Explain pubspec.yaml changes.
+I added google_fonts and url_launcher packages under dependencies.
+I also added assets/images/ under flutter assets so Flutter can read local images.
+
+6. Explain one OOP concept.
+Encapsulation: I stored related place data inside PlaceModel.
+Abstraction: PlaceController hides the filtering and saving logic from the UI screens.
+
+7. Small live change examples.
+Add a new place in place_controller.dart inside the _places list.
+Change spacing by editing SizedBox height.
+Add a button in DetailsScreen.
+Change BottomNavigationBar labels.

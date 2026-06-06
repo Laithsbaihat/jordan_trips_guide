@@ -1,0 +1,28 @@
+EMERGENCY STEPS
+
+1. Unzip this folder.
+2. Open VS Code.
+3. File > Open Folder > select jordan_trips_guide_starter.
+4. When Flutter finishes installing, open Terminal and run:
+
+flutter create .
+flutter pub get
+flutter run
+
+5. Important quick customization:
+- Open lib/screens/about_screen.dart and replace "Write Your Name Here" with your name.
+- Open lib/controllers/place_controller.dart and change at least one place title/description.
+- Take screenshots from the running app.
+- Upload to GitHub with at least 4 commits:
+
+git init
+git add .
+git commit -m "Initial Flutter project setup"
+git add .
+git commit -m "Add models and controller"
+git add .
+git commit -m "Add screens and navigation"
+git add .
+git commit -m "Add search filter saved feature"
+
+Use GitHub Desktop if commands are hard.
