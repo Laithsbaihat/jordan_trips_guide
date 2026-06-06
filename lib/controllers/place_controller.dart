@@ -45,7 +45,8 @@ class PlaceController {
       mapUrl: 'https://maps.google.com/?q=Dead+Sea+Jordan',
       rating: 4.7,
       description:
-          'The Dead Sea is famous for its very salty water and relaxing resorts. It is one of the lowest points on Earth and a popular place for wellness tourism.',
+          'The Dead Sea is famous for its very salty water and relaxing resorts. It is one of the lowest points on Earth and a popular place for wellness tourism.'
+          'It is recommended for students and tourists.',
     ),
     PlaceModel(
       id: 4,
