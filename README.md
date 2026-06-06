@@ -88,3 +88,10 @@ flutter run
 - Data comes from PlaceController.
 - The selected PlaceModel is passed to DetailsScreen using Navigator.push and constructor parameters.
 - Assets are registered in pubspec.yaml under assets/images/.
+
+
+
+
+## Live Discussion Preparation
+
+I can explain the folder structure, models, controller, ListView.builder, navigation, packages, assets, and OOP concepts used in this project.
